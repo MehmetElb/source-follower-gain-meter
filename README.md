@@ -99,7 +99,7 @@ sh fpga/run_tests.sh
 
 ![ModelSim waveform of the full system test](images/modelsim_tb_top.png)
 
-*The simulated circuit has a gain of 0.98, then 0.95 after the button press. The display follows: 979, then 964 (old and new results averaged together), 949 and 950. The code has since been translated to English, so some signal names in this picture differ from the current testbench.*
+*The simulated circuit has a gain of 0.98, then 0.95 after the button press. The display follows: 979, then 964 (old and new results averaged together), 949 and 950. The code has since been translated to English, so some signal names in this picture differ from the current testbench.(av_gercek is now av_true, ekran_sayi is now display_num.)*
 
 ## Building it
 
