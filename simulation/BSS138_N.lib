@@ -1,0 +1,12 @@
+* Simple BSS138 stand-in for source_follower.asc (pins: Drain Gate Source)
+* Level-1 MOSFET, Vth is set from the schematic (.param Vth=1.3).
+* Good enough for the bias point and the 1 kHz gain of this circuit.
+* For other uses, take the official BSS138 model from the manufacturer.
+.subckt BSS138_N 20 10 30
+M1 20 10 30 30 NSIMPLE L=1u W=1u
+.model NSIMPLE NMOS(LEVEL=1 VTO={Vth} KP=0.65 LAMBDA=0.01)
+Cgs 10 30 40p
+Cgd 20 10 10p
+Dbody 30 20 DBODY
+.model DBODY D(IS=1e-13 CJO=20p)
+.ends BSS138_N

@@ -1,0 +1,19 @@
+# KiCad
+*.kicad_prl
+*.lck
+*-backups/
+.history/
+# Efinity
+outflow/
+work_pnr/
+work_pt/
+work_syn/
+# ModelSim
+work/
+transcript
+*.wlf
+*.mpf
+*.cr.mti
+# LTspice
+*.raw
+*.log
